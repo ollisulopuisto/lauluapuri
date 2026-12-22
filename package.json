@@ -11,7 +11,7 @@
   "devDependencies": {
     "@vitest/ui": "^5.1.2",
     "husky": "^9.1.7",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "vitest": "^5.0.5"
   }
 }
